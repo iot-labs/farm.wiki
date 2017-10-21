@@ -1,5 +1,10 @@
 # IoT Labs - Farm
 
+## Git / Github 관련
+
+## 강의 자료
+- [@E-nuri](https://github.com/E-nuri) 님의 자료 : https://drive.google.com/file/d/0Bzn9675g1wbdMTVfbTZBTXZTaWM/view
+
 ## 커밋 메시지 작성
 - 좋은 git 커밋 메시지를 작성하기 위한 7가지 약속
   - http://meetup.toast.com/posts/106
